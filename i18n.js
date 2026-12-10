@@ -28,7 +28,7 @@ window.I18N = {
     C02: { title: "Gilded Owl", note: "Featured in Meshy's official Meshy 7 article: a gilded mechanical owl, with clay model, 4K PBR renders and turntables.",
       steps: { "c02-m1-clay": ["Clay model", "4K clay model generated with Meshy."], "c02-m2-pbr": ["4K PBR render", "PBR render of the gilding and mechanical details."],
         "c02-m3-turn": ["Clay and PBR turntables", "Clay and PBR turntables, 6 seconds each."], "c02-m4-sheets": ["Clay / PBR overview", "Clay and PBR side by side."] } },
-    C03: { title: "Four Expressions · Old Woman Bust", note: "Featured in Meshy's official Meshy 7 article: an old woman's bust in four expressions, with clay, PBR and an expression relay clip.",
+    C03: { title: "Four Expressions · Elder Bust", note: "Featured in Meshy's official Meshy 7 article: an elderly bust in four expressions, with clay, PBR and an expression relay clip.",
       steps: { "c03-m1-clay": ["Four expressions in clay", "Clay models of joy, anger, sorrow and delight."], "c03-m2-pbr": ["4K PBR renders", "4K PBR renders of all four expressions."],
         "c03-m3-relay": ["Expression relay clip", "A 12-second bust clip cycling the expressions, in clay and PBR."], "c03-m4-sheets": ["Clay / PBR overview", "Multi-angle clay, multi-angle PBR, and clay vs PBR side by side."] } },
     C04: { title: "Dragon Jade Disc", note: "Featured in Meshy's official Meshy 7 article: a carved dragon jade disc, with PBR renders and turntables.",

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>BJ Lin · 从草图到成片</title>
-<meta name="description" content="BJ Lin 的 3D 美术、插画与 AI 协作作品，每件都附从概念到定稿的制作过程。">
+<title>BJ Lin · From sketch to final</title>
+<meta name="description" content="3D art, illustration and AI-assisted work by BJ Lin, each with its process from concept to final.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='10' y='43' font-family='Arial' font-weight='700' font-size='28' fill='%239fd0c4'%3EBJ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -13,33 +13,34 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="./">BJ Lin</a>
-    <a class="ext" href="https://linbingjun.artstation.com/">ArtStation</a>
+    <span class="top-r"><a class="ext" href="https://linbingjun.artstation.com/">ArtStation</a><button class="lang" id="lang" type="button"></button></span>
   </div>
 </header>
 
 <section class="wrap intro">
   <div>
-    <h1>从草图到成片</h1>
-    <p>3D 美术、插画，以及和 AI 一起做出来的东西。每件作品都留着过程：概念、白模、姿态、材质到定稿，点任一步就能看到当时的图。</p>
+    <h1 id="h1"></h1>
+    <p id="introText"></p>
   </div>
   <p class="count" id="count"></p>
 </section>
 
-<nav class="wrap tabs" id="tabs" aria-label="按类别查看"></nav>
+<nav class="wrap tabs" id="tabs" aria-label="Categories"></nav>
 
 <main class="wrap" id="cases"></main>
 
 <footer class="wrap foot">
-  <p>© BJ Lin。作品仅供浏览，未经许可请勿转载或商用。</p>
+  <p id="footText"></p>
 </footer>
 
-<dialog id="lightbox" aria-label="查看大图">
-  <button class="lb-close" id="lbClose" aria-label="关闭大图">关闭</button>
+<dialog id="lightbox" aria-label="Image viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close"></button>
   <div class="lb-media" id="lbMedia"></div>
   <p class="lb-cap" id="lbCap"></p>
 </dialog>
 
 <script src="data.js"></script>
+<script src="i18n.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

@@ -5,21 +5,21 @@ window.I18N = {
       title: "BJ Lin · From sketch to final",
       h1: "From sketch to final",
       intro: "3D art, illustration, and things I make with AI. Every project keeps its process: concept, blockout, pose, materials, final. Click any step to see the image from that stage.",
-      count: (w, n) => `<b>${w}</b>projects, ${n} process images`,
+      count: (w, n) => `${w} projects, ${n} process images`,
       all: "All", process: "Process", rest: n => `${n} more images`, role: "My role: ",
       demo: "Open interactive demo", article: "Read the published article", play: "Play video",
       final: "Final", close: "Close", footer: "© BJ Lin. For viewing only. Please do not repost or use commercially without permission.",
-      lang: "中文", langLabel: "切换到中文"
+      lang: "中文", langLabel: "切换到中文", prev: "Previous step", next: "Next step", jump: "Jump to project", viewer: "Image viewer"
     },
     zh: {
       title: "BJ Lin · 从草图到成片",
       h1: "从草图到成片",
       intro: "3D 美术、插画，以及和 AI 一起做出来的东西。每件作品都留着过程：概念、白模、姿态、材质到定稿，点任一步就能看到当时的图。",
-      count: (w, n) => `<b>${w}</b>件作品，${n} 张过程图`,
+      count: (w, n) => `${w} 件作品，${n} 张过程图`,
       all: "全部", process: "制作过程", rest: n => `其余 ${n} 张图`, role: "负责：",
       demo: "打开互动演示", article: "查看公开文章", play: "播放视频",
       final: "定稿", close: "关闭", footer: "© BJ Lin。作品仅供浏览，未经许可请勿转载或商用。",
-      lang: "EN", langLabel: "Switch to English"
+      lang: "EN", langLabel: "Switch to English", prev: "上一步", next: "下一步", jump: "跳到作品", viewer: "看大图"
     }
   },
   cats: { "角色与道具": "Characters & props", "场景与实时": "Scenes & real-time", "插画与视觉": "Illustration", "练习与研究": "Studies" },
